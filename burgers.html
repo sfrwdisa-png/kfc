@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burgers — KFC</title>
+  <meta name="description" content="Explore crispy KFC chicken burgers: Zinger Spicy Burger, Double Sanders Burger, Classic Crunch Burger, and Boxmaster.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="KFC Home">
+        <span class="brand-stripes" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>KFC</span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+      <label for="menu-toggle" class="menu-icon" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+
+        <div class="nav-dropdown">
+          <a href="menu.html" class="nav-link active">Menu &#9662;</a>
+          <div class="nav-dropdown-panel">
+            <a href="menu.html" class="nav-dropdown-link">Full Menu</a>
+            <a href="burgers.html" class="nav-dropdown-link active">Burgers</a>
+            <a href="chicken.html" class="nav-dropdown-link">Chicken &amp; Buckets</a>
+            <a href="twisters.html" class="nav-dropdown-link">Twisters &amp; Rolls</a>
+            <a href="combos.html" class="nav-dropdown-link">Combo Meals</a>
+            <a href="sides.html" class="nav-dropdown-link">Sides &amp; Sauces</a>
+            <a href="drinks.html" class="nav-dropdown-link">Drinks &amp; Lemonades</a>
+            <a href="desserts.html" class="nav-dropdown-link">Desserts &amp; Bakery</a>
+          </div>
+        </div>
+
+        <a href="offers.html" class="nav-link">Offers</a>
+        <a href="delivery.html" class="nav-link">Delivery</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="locations.html" class="nav-link">Locations</a>
+        <a href="order.html" class="btn btn-primary btn-small nav-order-mobile">Order Now</a>
+      </nav>
+
+      <a href="order.html" class="btn btn-primary btn-small header-cta">Order Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero page-hero-burgers">
+      <div class="container">
+        <div class="page-hero-content">
+          <span class="section-kicker">Signature Stacks</span>
+          <h1 class="page-hero-title">Crispy Burgers</h1>
+          <p class="page-hero-text">Warm toasted brioche buns, whole-muscle hand-breaded chicken fillets, aged cheddar cheese, and bold house sauces.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark">
+      <div class="container">
+        <div class="category-bar" aria-label="Menu categories">
+          <a href="menu.html" class="category-link">All Items</a>
+          <a href="burgers.html" class="category-link active">Burgers</a>
+          <a href="chicken.html" class="category-link">Chicken &amp; Buckets</a>
+          <a href="twisters.html" class="category-link">Twisters</a>
+          <a href="combos.html" class="category-link">Combos</a>
+          <a href="sides.html" class="category-link">Sides &amp; Sauces</a>
+          <a href="drinks.html" class="category-link">Drinks</a>
+          <a href="desserts.html" class="category-link">Desserts</a>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="card-image-wrap">
+              <span class="card-badge card-badge-red">Spicy Hit</span>
+              <img src="images/burgers/spicy-burger.jpg" alt="Zinger Spicy Burger">
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Hot &amp; Spicy</span>
+              <h2 class="card-title">Zinger Spicy Burger</h2>
+              <p class="card-description">Our iconic spicy marinated fillet layered with melted cheddar, crisp lettuce, red onion, fresh tomato, and red chili glaze.</p>
+              <p class="card-specs">215 g &bull; 510 kcal</p>
+              <div class="card-footer">
+                <div class="card-price">34 TJS</div>
+                <a href="order.html" class="btn btn-primary btn-small">Order Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-image-wrap">
+              <span class="card-badge">Double Fillet</span>
+              <img src="images/burgers/double-burger.jpg" alt="Double Sanders Burger">
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Maximum Crunch</span>
+              <h2 class="card-title">Double Sanders Burger</h2>
+              <p class="card-description">Two crispy chicken fillets stacked with double cheddar cheese, crunchy dill pickles, and creamy black pepper sauce.</p>
+              <p class="card-specs">295 g &bull; 680 kcal</p>
+              <div class="card-footer">
+                <div class="card-price">48 TJS</div>
+                <a href="order.html" class="btn btn-primary btn-small">Order Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-image-wrap">
+              <img src="images/burgers/classic-burger.jpg" alt="Classic Crunch Burger">
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Original Recipe</span>
+              <h2 class="card-title">Classic Crunch Burger</h2>
+              <p class="card-description">Golden chicken fillet paired with sliced tomato, crisp lettuce, cheddar cheese, pickles, and signature burger sauce.</p>
+              <p class="card-specs">205 g &bull; 475 kcal</p>
+              <div class="card-footer">
+                <div class="card-price">29 TJS</div>
+                <a href="order.html" class="btn btn-primary btn-small">Order Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-image-wrap">
+              <span class="card-badge card-badge-red">Tower Build</span>
+              <img src="images/burgers/boxmaster.jpg" alt="Boxmaster Deluxe with Hashbrown">
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Hearty Classic</span>
+              <h2 class="card-title">Boxmaster Original</h2>
+              <p class="card-description">Crispy chicken fillet, golden hashbrown patty, melted cheese, fresh tomato, and lettuce grilled inside a folded tortilla.</p>
+              <p class="card-specs">285 g &bull; 640 kcal</p>
+              <div class="card-footer">
+                <div class="card-price">39 TJS</div>
+                <a href="order.html" class="btn btn-primary btn-small">Order Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-image-wrap">
+              <img src="images/burgers/spicy-burger.jpg" alt="Chef Tower Cheese Burger">
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Chef's Pick</span>
+              <h2 class="card-title">Zinger Tower Cheese</h2>
+              <p class="card-description">Spicy Zinger fillet crowned with extra cheddar sauce, crunchy pickles, crisp lettuce, and smoky pepper dressing.</p>
+              <p class="card-specs">250 g &bull; 590 kcal</p>
+              <div class="card-footer">
+                <div class="card-price">41 TJS</div>
+                <a href="order.html" class="btn btn-primary btn-small">Order Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-image-wrap">
+              <img src="images/burgers/classic-burger.jpg" alt="Junior Chicken Burger">
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Light Bite</span>
+              <h2 class="card-title">Longer &amp; Light Burger</h2>
+              <p class="card-description">Tender crispy chicken strip with fresh iceberg lettuce, tangy pickles, and house dressing on a soft sesame bun.</p>
+              <p class="card-specs">155 g &bull; 360 kcal</p>
+              <div class="card-footer">
+                <div class="card-price">21 TJS</div>
+                <a href="order.html" class="btn btn-primary btn-small">Order Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-panel">
+      <div class="container">
+        <div class="split-feature">
+          <div class="split-media">
+            <img src="images/backgrounds/combo-meal.jpg" alt="Complete KFC Burger Combo Meal">
+          </div>
+          <div class="split-content">
+            <span class="section-kicker">Complete Meal</span>
+            <h2 class="section-title">Turn Any Burger Into A Box</h2>
+            <p>Upgrade your burger with golden thick-cut French fries, crispy chicken nuggets, dipping sauce, and an iced beverage of your choice.</p>
+            <div class="split-actions">
+              <a href="combos.html" class="btn btn-primary">Explore Combos</a>
+              <a href="order.html" class="btn btn-outline">Build Custom Order</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <span class="brand-stripes" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>KFC</span>
+          </a>
+          <p class="footer-brand-text">Hand-breaded chicken, bold Zinger burgers, toasted Twister wraps, and sharing buckets prepared fresh to order every day.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Main Menu</h3>
+          <ul class="footer-links">
+            <li><a href="menu.html">Full Menu</a></li>
+            <li><a href="burgers.html">Burgers</a></li>
+            <li><a href="chicken.html">Chicken &amp; Buckets</a></li>
+            <li><a href="twisters.html">Twisters &amp; Rolls</a></li>
+            <li><a href="combos.html">Combo Meals</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Sides &amp; More</h3>
+          <ul class="footer-links">
+            <li><a href="sides.html">Sides &amp; Sauces</a></li>
+            <li><a href="drinks.html">Drinks &amp; Lemonades</a></li>
+            <li><a href="desserts.html">Desserts &amp; Bakery</a></li>
+            <li><a href="offers.html">Special Offers</a></li>
+            <li><a href="order.html">Order Online</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Restaurants</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="delivery.html">Delivery &amp; Pickup</a></li>
+            <li><a href="about.html">Our Story &amp; Quality</a></li>
+            <li><a href="locations.html">Locations &amp; Contacts</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 KFC Restaurants. All rights reserved.</span>
+        <span>Open Daily &bull; Dine-In, Takeaway &amp; Express Delivery</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
